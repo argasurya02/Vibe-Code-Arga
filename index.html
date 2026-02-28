@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Creative Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Port<span>folio</span>.</a>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">🌙</button>
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero section-padding">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="gradient-text">Arga D</span></h1>
+            <p class="tagline">Creative Web Developer</p>
+            <p class="hero-description">I build modern, responsive, and visually appealing web experiences.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <img src="asset/gweh.png" alt="Alex Doe Profile">
+                </div>
+            </div>
+    </section>
+
+    <section id="about" class="about section-padding">
+        <h2 class="section-title">About <span>Me</span></h2>
+        <div class="about-content">
+            <p>
+                Hello! I am a passionate Web Developer with a strong focus on creating clean, elegant, and user-friendly
+                digital experiences. I specialize in front-end development, turning complex problems into beautiful,
+                intuitive interface designs. When I'm not coding, you can find me exploring new design trends or
+                learning emerging technologies.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills" class="skills section-padding">
+        <h2 class="section-title">My <span>Skills</span></h2>
+        <div class="skills-container">
+            <div class="skill-tag">HTML5</div>
+            <div class="skill-tag">CSS3</div>
+            <div class="skill-tag">JavaScript (ES6+)</div>
+            <div class="skill-tag">Responsive Design</div>
+            <div class="skill-tag">UI/UX Principles</div>
+            <div class="skill-tag">Git & GitHub</div>
+            <div class="skill-tag">Web Accessibility</div>
+            <div class="skill-tag">Figma</div>
+            <div class="skill-tag">C-Programing</div>
+            <div class="skill-tag">Python</div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects section-padding">
+        <h2 class="section-title">Featured <span>Projects</span></h2>
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="asset/BadminClub-Open-Mabar-Bulutangkis-02-28-2026_11_01_AM.png" alt="Project 1">
+                </div>
+                <div class="project-info">
+                    <h3>Badminton E-Commerce</h3>
+                    <p>
+                        A modern and fully responsive e-commerce platform for badminton equipment, featuring an intuitive shopping
+                        experience, dynamic cart management, and smart product filtering.
+                    </p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="asset/Mathhack.jpeg" alt="Project 2">
+                </div>
+                <div class="project-info">
+                    <h3>Math Hack</h3>
+                    <p>
+                        A simple math-based game developed in C for an AOL project, designed to improve logical thinking through interactive
+                        gameplay and problem-solving challenges.
+                    </p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="asset/orange.jpeg" alt="Project 3">
+                </div>
+                <div class="project-info">
+                    <h3>Orange-Brew-Cafe</h3>
+                    <p>
+                        A full-stack cafe website prototype developed in collaboration with a local cafe, featuring a complete menu system
+                        and backend functionality for content and data management.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact section-padding">
+        <h2 class="section-title">Get In <span>Touch</span></h2>
+        <p class="contact-desc">Have a project in mind or just want to say hi? Feel free to reach out!</p>
+        <div class="contact-form-container">
+            <form id="contactForm" class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; <span id="year"></span> Alex Doe. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
